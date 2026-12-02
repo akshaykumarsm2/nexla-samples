@@ -1,0 +1,209 @@
+{
+  "entity": "collection",
+  "count": 10,
+  "page": 1,
+  "next_page": 2,
+  "items": [
+    {
+      "id": "pay_2001",
+      "amount": 9571,
+      "currency": "INR",
+      "status": "authorized",
+      "method": "card",
+      "created_at": 1795970100,
+      "customer": {
+        "id": "cust_301",
+        "email": "user1@example.com",
+        "contact": "+919000001001"
+      },
+      "card": {
+        "network": "Visa",
+        "last4": "7787"
+      },
+      "error": null,
+      "notes": {
+        "order_ref": "ORD-5001"
+      }
+    },
+    {
+      "id": "pay_2002",
+      "amount": 22143,
+      "currency": "INR",
+      "status": "captured",
+      "method": "wallet",
+      "created_at": 1795977900,
+      "customer": {
+        "id": "cust_302",
+        "email": "user2@example.com",
+        "contact": "+919000001002"
+      },
+      "card": null,
+      "error": null,
+      "notes": {
+        "order_ref": "ORD-5002"
+      }
+    },
+    {
+      "id": "pay_2003",
+      "amount": 71186,
+      "currency": "INR",
+      "status": "captured",
+      "method": "netbanking",
+      "created_at": 1795936380,
+      "customer": {
+        "id": "cust_303",
+        "email": "user3@example.com",
+        "contact": "+919000001003"
+      },
+      "card": {
+        "network": "Mastercard",
+        "last4": "6118"
+      },
+      "error": null,
+      "notes": {
+        "order_ref": "ORD-5003"
+      }
+    },
+    {
+      "id": "pay_2004",
+      "amount": 68339,
+      "currency": "INR",
+      "status": "failed",
+      "method": "upi",
+      "created_at": 1795964220,
+      "customer": {
+        "id": "cust_304",
+        "email": "user4@example.com",
+        "contact": "+919000001004"
+      },
+      "card": null,
+      "error": {
+        "code": "BAD_REQUEST_ERROR",
+        "reason": "payment_failed"
+      },
+      "notes": {
+        "order_ref": "ORD-5004"
+      }
+    },
+    {
+      "id": "pay_2005",
+      "amount": 29951,
+      "currency": "INR",
+      "status": "captured",
+      "method": "netbanking",
+      "created_at": 1795940820,
+      "customer": {
+        "id": "cust_305",
+        "email": "user5@example.com",
+        "contact": "+919000001005"
+      },
+      "card": {
+        "network": "Visa",
+        "last4": "9638"
+      },
+      "error": null,
+      "notes": {
+        "order_ref": "ORD-5005"
+      }
+    },
+    {
+      "id": "pay_2006",
+      "amount": 30661,
+      "currency": "INR",
+      "status": "authorized",
+      "method": "card",
+      "created_at": 1795978440,
+      "customer": {
+        "id": "cust_306",
+        "email": "user6@example.com",
+        "contact": "+919000001006"
+      },
+      "card": null,
+      "error": null,
+      "notes": {
+        "order_ref": "ORD-5006"
+      }
+    },
+    {
+      "id": "pay_2007",
+      "amount": 9805,
+      "currency": "INR",
+      "status": "captured",
+      "method": "card",
+      "created_at": 1795911240,
+      "customer": {
+        "id": "cust_307",
+        "email": "user7@example.com",
+        "contact": "+919000001007"
+      },
+      "card": {
+        "network": "Visa",
+        "last4": "0514"
+      },
+      "error": null,
+      "notes": {
+        "order_ref": "ORD-5007"
+      }
+    },
+    {
+      "id": "pay_2008",
+      "amount": 9787,
+      "currency": "INR",
+      "status": "authorized",
+      "method": "card",
+      "created_at": 1795950960,
+      "customer": {
+        "id": "cust_308",
+        "email": "user8@example.com",
+        "contact": "+919000001008"
+      },
+      "card": null,
+      "error": null,
+      "notes": {
+        "order_ref": "ORD-5008"
+      }
+    },
+    {
+      "id": "pay_2009",
+      "amount": 88184,
+      "currency": "INR",
+      "status": "failed",
+      "method": "card",
+      "created_at": 1795944600,
+      "customer": {
+        "id": "cust_309",
+        "email": "user9@example.com",
+        "contact": "+919000001009"
+      },
+      "card": {
+        "network": "RuPay",
+        "last4": "2167"
+      },
+      "error": {
+        "code": "BAD_REQUEST_ERROR",
+        "reason": "payment_failed"
+      },
+      "notes": {
+        "order_ref": "ORD-5009"
+      }
+    },
+    {
+      "id": "pay_2010",
+      "amount": 76025,
+      "currency": "INR",
+      "status": "failed",
+      "method": "card",
+      "created_at": 1795980540,
+      "customer": {
+        "id": "cust_310",
+        "email": "user10@example.com",
+        "contact": "+919000001010"
+      },
+      "card": null,
+      "error": null,
+      "notes": {
+        "order_ref": "ORD-5010"
+      }
+    }
+  ]
+}
